@@ -16,4 +16,5 @@ jobs:
       - name: trigger
         shell: bash
         run:  gh aw run copilot-opt --repo Engineered-AI/agentic-workflows
-    
+        env:
+          GH_TOKEN: ${{ github.token }}
