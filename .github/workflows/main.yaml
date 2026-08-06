@@ -1,0 +1,19 @@
+name: token-scope
+on:
+  push:
+    branches:
+      - "**"
+
+jobs:
+  list-aw:
+    runs-on: ubuntu-latest
+    steps:
+      - name: install gh-aw
+        shell: bash
+        run: gh extension install github/gh-aw
+
+      
+      - name: trigger
+        shell: bash
+        run:  gh aw run copilot-opt --repo Engineered-AI/agentic-workflows
+    
